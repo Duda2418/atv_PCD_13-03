@@ -3,10 +3,10 @@
 # Relatório ATIVIDADE 11-03
 
 **Disciplina:PARALELIZAÇÃO DE SOMA DE VETO 
-**Aluno(s): Maria E
-**Turma:**
-**Professor:**
-**Data:**
+**Aluno(s): Maria Eduarda Paim
+**Turma:ADS 4 SEMESTRE
+**Professor:Rafael
+**Data:13/03/2026
 
 ---
 
